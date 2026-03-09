@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi\\services\\hackernewsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|solutionrelative:hackernewsapi\\services\\hackernewsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi\\infrastructure\\throttlingdelegationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|solutionrelative:hackernewsapi\\infrastructure\\throttlingdelegationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|solutionrelative:hackernewsapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|solutionrelative:hackernewsapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi\\backgroundservices\\cachewarmupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|solutionrelative:hackernewsapi\\backgroundservices\\cachewarmupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi\\models\\hackernewsitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|solutionrelative:hackernewsapi\\models\\hackernewsitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F44872F9-1988-4D36-8667-41FE4E232626}|HackerNewsApi.Tests\\HackerNewsApi.Tests.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi.tests\\hackernewsservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F44872F9-1988-4D36-8667-41FE4E232626}|HackerNewsApi.Tests\\HackerNewsApi.Tests.csproj|solutionrelative:hackernewsapi.tests\\hackernewsservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi\\infrastructure\\hackernewsapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|solutionrelative:hackernewsapi\\infrastructure\\hackernewsapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi\\infrastructure\\ihackernewsapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|solutionrelative:hackernewsapi\\infrastructure\\ihackernewsapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi\\controllers\\storiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|solutionrelative:hackernewsapi\\controllers\\storiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi\\hackernewsapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|solutionrelative:hackernewsapi\\hackernewsapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi\\settings\\cachesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|solutionrelative:hackernewsapi\\settings\\cachesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi\\services\\ihackernewsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|solutionrelative:hackernewsapi\\services\\ihackernewsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|f:\\_prog\\_tasks\\hackernewsapi\\hackernewsapi\\hackernewsapi\\models\\storydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{799E1AF7-0E6B-4E74-8E1B-DBD806A89883}|HackerNewsApi\\HackerNewsApi.csproj|solutionrelative:hackernewsapi\\models\\storydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 3755,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HackerNewsServiceTests.cs",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi.Tests\\HackerNewsServiceTests.cs",
+              "RelativeDocumentMoniker": "HackerNewsApi.Tests\\HackerNewsServiceTests.cs",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi.Tests\\HackerNewsServiceTests.cs",
+              "RelativeToolTip": "HackerNewsApi.Tests\\HackerNewsServiceTests.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAcwD8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T11:10:11.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CacheWarmupService.cs",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\BackgroundServices\\CacheWarmupService.cs",
+              "RelativeDocumentMoniker": "HackerNewsApi\\BackgroundServices\\CacheWarmupService.cs",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\BackgroundServices\\CacheWarmupService.cs",
+              "RelativeToolTip": "HackerNewsApi\\BackgroundServices\\CacheWarmupService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBcAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T10:25:04.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IHackerNewsService.cs",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Services\\IHackerNewsService.cs",
+              "RelativeDocumentMoniker": "HackerNewsApi\\Services\\IHackerNewsService.cs",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Services\\IHackerNewsService.cs",
+              "RelativeToolTip": "HackerNewsApi\\Services\\IHackerNewsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T09:35:27.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ThrottlingDelegationHandler.cs",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Infrastructure\\ThrottlingDelegationHandler.cs",
+              "RelativeDocumentMoniker": "HackerNewsApi\\Infrastructure\\ThrottlingDelegationHandler.cs",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Infrastructure\\ThrottlingDelegationHandler.cs",
+              "RelativeToolTip": "HackerNewsApi\\Infrastructure\\ThrottlingDelegationHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T16:47:20.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Program.cs",
+              "RelativeDocumentMoniker": "HackerNewsApi\\Program.cs",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Program.cs",
+              "RelativeToolTip": "HackerNewsApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T16:41:16.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IHackerNewsApiClient.cs",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Infrastructure\\IHackerNewsApiClient.cs",
+              "RelativeDocumentMoniker": "HackerNewsApi\\Infrastructure\\IHackerNewsApiClient.cs",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Infrastructure\\IHackerNewsApiClient.cs",
+              "RelativeToolTip": "HackerNewsApi\\Infrastructure\\IHackerNewsApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T16:34:02.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StoryDto.cs",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Models\\StoryDto.cs",
+              "RelativeDocumentMoniker": "HackerNewsApi\\Models\\StoryDto.cs",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Models\\StoryDto.cs",
+              "RelativeToolTip": "HackerNewsApi\\Models\\StoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T16:32:41.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HackerNewsItem.cs",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Models\\HackerNewsItem.cs",
+              "RelativeDocumentMoniker": "HackerNewsApi\\Models\\HackerNewsItem.cs",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Models\\HackerNewsItem.cs",
+              "RelativeToolTip": "HackerNewsApi\\Models\\HackerNewsItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T16:28:49.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CacheSettings.cs",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Settings\\CacheSettings.cs",
+              "RelativeDocumentMoniker": "HackerNewsApi\\Settings\\CacheSettings.cs",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Settings\\CacheSettings.cs",
+              "RelativeToolTip": "HackerNewsApi\\Settings\\CacheSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T16:25:34.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HackerNewsApi",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi.csproj",
+              "RelativeDocumentMoniker": "HackerNewsApi\\HackerNewsApi.csproj",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi.csproj",
+              "RelativeToolTip": "HackerNewsApi\\HackerNewsApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-06T16:23:47.964Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 3746,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\appsettings.json",
+              "RelativeDocumentMoniker": "HackerNewsApi\\appsettings.json",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\appsettings.json",
+              "RelativeToolTip": "HackerNewsApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-08T09:17:54.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HackerNewsApiClient.cs",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Infrastructure\\HackerNewsApiClient.cs",
+              "RelativeDocumentMoniker": "HackerNewsApi\\Infrastructure\\HackerNewsApiClient.cs",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Infrastructure\\HackerNewsApiClient.cs",
+              "RelativeToolTip": "HackerNewsApi\\Infrastructure\\HackerNewsApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T11:46:16.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HackerNewsService.cs",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Services\\HackerNewsService.cs",
+              "RelativeDocumentMoniker": "HackerNewsApi\\Services\\HackerNewsService.cs",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Services\\HackerNewsService.cs",
+              "RelativeToolTip": "HackerNewsApi\\Services\\HackerNewsService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T09:37:20.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StoriesController.cs",
+              "DocumentMoniker": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Controllers\\StoriesController.cs",
+              "RelativeDocumentMoniker": "HackerNewsApi\\Controllers\\StoriesController.cs",
+              "ToolTip": "F:\\_PROG\\_TASKS\\HackerNewsApi\\HackerNewsApi\\HackerNewsApi\\Controllers\\StoriesController.cs",
+              "RelativeToolTip": "HackerNewsApi\\Controllers\\StoriesController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T20:37:24.455Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
